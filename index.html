@@ -1,0 +1,1442 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meng Jin · Shanghai Jiao Tong University</title>
+  <meta name="description" content="Personal homepage of Meng Jin, Professor at the School of Artificial Intelligence, Shanghai Jiao Tong University. Research on backscatter communication, AI-native physical layers, wireless sensing, and ubiquitous computing.">
+  <meta property="og:title" content="Meng Jin · Shanghai Jiao Tong University">
+  <meta property="og:description" content="Professor at Shanghai Jiao Tong University working on ultra-low-power wireless communication, RFID, acoustic sensing, and ubiquitous computing.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./jinmeng.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%234f46e5'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='32' text-anchor='middle' fill='white'%3EMJ%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var savedTheme = localStorage.getItem("theme");
+      if (savedTheme === "dark" || (!savedTheme && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Meng Jin home">
+        <span class="brand-mark" aria-hidden="true">MJ</span>
+        <span class="brand-text">
+          <strong>Meng Jin</strong>
+          <span>Shanghai Jiao Tong University</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#awards">Awards</a>
+        <a href="#students">Students</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5 8.6 8.6 0 1 0 20.5 14.2Z"></path>
+          </svg>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>Open to prospective PhD &amp; Master's students</span>
+        <h1 class="hero-title" id="hero-title">Meng <em>Jin</em></h1>
+        <p class="hero-role">Professor <span>· School of Artificial Intelligence · Shanghai Jiao Tong University</span></p>
+        <p class="hero-lede">Designing the next generation of ultra-low-power wireless systems — from backscatter communication and AI-native physical layers to RFID, acoustic, and ubiquitous sensing.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="mailto:jinm@sjtu.edu.cn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"></rect><path d="m4.5 7 7.5 5.7L19.5 7"></path></svg>
+            Get in touch
+          </a>
+          <a class="btn btn-ghost" href="#publications">
+            Explore publications
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </a>
+        </div>
+        <ul class="hero-interests" aria-label="Research areas">
+          <li>Backscatter</li>
+          <li>Wireless sensing</li>
+          <li>AI for PHY</li>
+          <li>Ubiquitous computing</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="portrait-shell">
+          <figure class="portrait-card">
+            <img src="./jinmeng.jpg" alt="Portrait of Meng Jin" width="728" height="1000" fetchpriority="high">
+            <figcaption class="portrait-caption">
+              <span>Shanghai Jiao Tong University</span>
+              <strong>Meng Jin</strong>
+            </figcaption>
+          </figure>
+          <div class="float-card float-a">
+            <span>Recognition</span>
+            <strong>ACM China Rising Star '23</strong>
+          </div>
+          <div class="float-card float-b">
+            <span>Since 2021</span>
+            <strong>John Hopcroft Center</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="stats-wrap container reveal">
+      <div class="stats-card" aria-label="Highlights">
+        <div class="stat">
+          <span class="stat-value">25</span>
+          <span class="stat-label">Journal papers</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">41</span>
+          <span class="stat-label">Conference papers</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">66</span>
+          <span class="stat-label">Selected publications</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">2</span>
+          <span class="stat-label">NSFC grants as PI</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 — About</span>
+          <h2 id="about-title">A little <em>about me</em></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text glass reveal">
+            <p>I am an Associate Professor and Ph.D. supervisor at John Hopcroft Center for Computer Science of Shanghai Jiao Tong University since February 2021. During 2018.07–2021.01, I was a postdoctoral researcher at Tsinghua University. I obtained my Ph.D., master's, and B.E. degree in the School of Information Science and Technology from Northwest University in 2018, 2015, and 2012.</p>
+            <div class="about-tags" aria-label="Research fields">
+              <span>IoT</span>
+              <span>Wireless Communication</span>
+              <span>Wireless Sensing</span>
+              <span>Ubiquitous Computing</span>
+              <span>AI-Native PHY</span>
+            </div>
+          </div>
+
+          <aside class="timeline-card glass reveal" aria-label="Academic journey">
+            <h3>Academic journey</h3>
+            <ol class="mini-timeline">
+              <li>
+                <span>2021 — Now</span>
+                <strong>Associate Professor &amp; Ph.D. Supervisor</strong>
+                <p>John Hopcroft Center for Computer Science, SJTU</p>
+              </li>
+              <li>
+                <span>2018 — 2021</span>
+                <strong>Postdoctoral Researcher</strong>
+                <p>Tsinghua University</p>
+              </li>
+              <li>
+                <span>2018</span>
+                <strong>Ph.D.</strong>
+                <p>School of Information Science and Technology, Northwest University</p>
+              </li>
+              <li>
+                <span>2015 · 2012</span>
+                <strong>M.S. &amp; B.E.</strong>
+                <p>Northwest University</p>
+              </li>
+            </ol>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 — Research</span>
+          <h2 id="research-title">Research <em>interests</em></h2>
+          <p>Working at the intersection of wireless communication, sensing, and intelligence to make IoT systems more capable, sustainable, and invisible.</p>
+        </div>
+
+        <div class="research-grid">
+          <article class="research-card reveal">
+            <div class="research-top">
+              <span class="research-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5a10 10 0 0 1 15 0M7.5 12.5a6 6 0 0 1 9 0M10.5 15.5a2 2 0 0 1 3 0"></path><circle cx="12" cy="18.5" r="1" fill="currentColor" stroke="none"></circle></svg>
+              </span>
+              <span class="research-index">01</span>
+            </div>
+            <h3>Backscatter Communication</h3>
+            <p>Ultra-low-power backscatter links, parallel decoding, and ambient IoT connectivity that operate with almost no power budget.</p>
+          </article>
+
+          <article class="research-card reveal">
+            <div class="research-top">
+              <span class="research-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"></rect><path d="M9.5 3.5v2M14.5 3.5v2M9.5 18.5v2M14.5 18.5v2M3.5 9.5h2M3.5 14.5h2M18.5 9.5h2M18.5 14.5h2"></path><path d="M10 12h4M12 10v4"></path></svg>
+              </span>
+              <span class="research-index">02</span>
+            </div>
+            <h3>AI-Native Physical Layer</h3>
+            <p>Learning-based modulation and interference-adaptive transmission for heterogeneous, low-end IoT devices.</p>
+          </article>
+
+          <article class="research-card reveal">
+            <div class="research-top">
+              <span class="research-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h6.1a2 2 0 0 1 1.5.6l4.5 5a1.7 1.7 0 0 1 0 2.4l-4.5 5a2 2 0 0 1-1.5.6H6.5A2.5 2.5 0 0 1 4 16.1Z"></path><circle cx="8" cy="12" r="1.2" fill="currentColor" stroke="none"></circle></svg>
+              </span>
+              <span class="research-index">03</span>
+            </div>
+            <h3>RFID &amp; Wireless Sensing</h3>
+            <p>Localization, grouping, material identification, and zero-power sensing with commodity RF hardware.</p>
+          </article>
+
+          <article class="research-card reveal">
+            <div class="research-top">
+              <span class="research-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h2M8 8v8M12 5v14M16 8v8M20 12h-2"></path></svg>
+              </span>
+              <span class="research-index">04</span>
+            </div>
+            <h3>Acoustic &amp; Ubiquitous Sensing</h3>
+            <p>Acoustic and mmWave sensing for wearables, robotics, and everyday environments.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="news" aria-labelledby="news-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">03 — News</span>
+          <h2 id="news-title">Latest <em>updates</em></h2>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-item reveal">
+            <span class="news-date">May 2024</span>
+            <p class="news-text">"DBscatter" accepted to TMC.</p>
+          </article>
+          <article class="news-item reveal">
+            <span class="news-date">Mar 2024</span>
+            <p class="news-text">"HELLO" accepted to UbiComp 2024.</p>
+          </article>
+          <article class="news-item reveal">
+            <span class="news-date">Mar 2024</span>
+            <p class="news-text">"FaB" accepted to ACM MobiSys 2024.</p>
+          </article>
+          <article class="news-item reveal">
+            <span class="news-date">Dec 2023</span>
+            <p class="news-text">"uTag" accepted to ACM MobiCom 2024.</p>
+          </article>
+          <article class="news-item reveal">
+            <span class="news-date">Jun 2023</span>
+            <p class="news-text">"Meta-Speaker" accepted to ACM MobiCom 2023.</p>
+          </article>
+          <article class="news-item reveal">
+            <span class="news-date">Mar 2023</span>
+            <p class="news-text">"SmartShell" accepted to ACM MobiSys 2023.</p>
+          </article>
+          <article class="news-item reveal">
+            <span class="news-date">Nov 2022</span>
+            <p class="news-text">"SpotSound" and "TaGroup" accepted to ACM MobiCom 2023.</p>
+          </article>
+          <article class="news-item reveal">
+            <span class="news-date">Sep 2022</span>
+            <p class="news-text">Two papers accepted by ACM SenSys 2022.</p>
+          </article>
+          <article class="news-item reveal">
+            <span class="news-date">Jun 2022</span>
+            <p class="news-text">One paper accepted by IEEE TMC.</p>
+          </article>
+          <article class="news-item reveal">
+            <span class="news-date">Mar 2022</span>
+            <p class="news-text">One paper accepted by ACM MobiSys 2022.</p>
+          </article>
+          <article class="news-item reveal">
+            <span class="news-date">Jan 2022</span>
+            <p class="news-text">Three papers accepted by IEEE/ACM IPSN 2022.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <div class="container">
+        <div class="pub-head-row reveal">
+          <div class="section-head">
+            <span class="eyebrow">04 — Publications</span>
+            <h2 id="publications-title">Selected <em>publications</em></h2>
+          </div>
+          <p class="pub-legend"><sup>*</sup>Corresponding author</p>
+        </div>
+
+        <div class="pub-toolbar reveal" role="region" aria-label="Publication filters">
+          <div class="filter-tabs" role="group" aria-label="Filter by publication type">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All <span>66</span></button>
+            <button class="filter-btn" type="button" data-filter="journal" aria-pressed="false">Journal <span>25</span></button>
+            <button class="filter-btn" type="button" data-filter="conference" aria-pressed="false">Conference <span>41</span></button>
+          </div>
+          <div class="pub-tools-right">
+            <span class="pub-count" id="pub-count">66 papers</span>
+            <label class="search-box">
+              <span class="visually-hidden" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">Search publications</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+              <input id="pub-search" type="search" placeholder="Search title, author…" autocomplete="off">
+            </label>
+          </div>
+        </div>
+
+        <div class="pub-list" id="pub-list">
+        <article class="pub-item" data-kind="journal" data-year="2026" data-search="2026 journal dyniaphy: dl-based interference-adaptive physical layer for iot networks tingchao fan, mingqi xie, meng jin journal of communications and information networks jcin">
+          <div class="pub-rail">
+            <span class="pub-year">2026</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">DyniaPHY: DL-Based Interference-Adaptive Physical Layer for IoT Networks</h3>
+            <p class="pub-authors">Tingchao Fan, Mingqi Xie, <strong class="self">Meng Jin</strong></p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">Journal of Communications and Information Networks</span>
+              <span class="tag">JCIN</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2026" data-search="2026 journal enabling “see-and-point” communication between robots huangwei wu, weiguo wang, meng jin*, zhuxuan he, qi cao, xinbing wang, chenghu zhou ieee transactions on mobile computing tmc ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2026</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Enabling “See-and-Point” Communication Between Robots</h3>
+            <p class="pub-authors">Huangwei Wu, Weiguo Wang, <strong class="self">Meng Jin</strong><sup class="corr-mark" title="Corresponding author">*</sup>, Zhuxuan He, Qi Cao, Xinbing Wang, Chenghu Zhou</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Mobile Computing</span>
+              <span class="tag">TMC</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2026" data-search="2026 journal neural-enhanced modulation for spatial selective transmission on low-end iot devices huangwei wu, tingchao fan, meng jin*, tao chen, xinbing wang, chenghu zhou ieee transactions on networking ton ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2026</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Neural-Enhanced Modulation for Spatial Selective Transmission on Low-End IoT Devices</h3>
+            <p class="pub-authors">Huangwei Wu, Tingchao Fan, <strong class="self">Meng Jin</strong><sup class="corr-mark" title="Corresponding author">*</sup>, Tao Chen, Xinbing Wang, Chenghu Zhou</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Networking</span>
+              <span class="tag">TON</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2026" data-search="2026 journal ultra-low-power backscatter for large-scale and high-rate sensing mingqi xie, meng jin*, fengyuan zhu, yuzhe zhang, xiaohua tian, xinbing wang, chenghu zhou ieee transactions on networking ton ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2026</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Ultra-Low-Power Backscatter for Large-Scale and High-Rate Sensing</h3>
+            <p class="pub-authors">Mingqi Xie, <strong class="self">Meng Jin</strong><sup class="corr-mark" title="Corresponding author">*</sup>, Fengyuan Zhu, Yuzhe Zhang, Xiaohua Tian, Xinbing Wang, Chenghu Zhou</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Networking</span>
+              <span class="tag">TON</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2026" data-search="2026 journal revisiting parallel decoding for lora: realistic collisions meet low-snr receptions qianwu chen, mingqi xie, herui li, tingchao fan, meng jin*, xinbing wang ieee transactions on mobile computing tmc ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2026</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Revisiting Parallel Decoding for LoRa: Realistic Collisions Meet Low-SNR Receptions</h3>
+            <p class="pub-authors">Qianwu Chen, Mingqi Xie, Herui Li, Tingchao Fan, <strong class="self">Meng Jin</strong><sup class="corr-mark" title="Corresponding author">*</sup>, Xinbing Wang</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Mobile Computing</span>
+              <span class="tag">TMC</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2026" data-search="2026 journal enhancing wi-fi rss with near-field reflective surface linling zhong, mingwei ouyang, fengyuan zhu, bingbing wang, tao qiang, meng jin, yuanming shi, yunlong lu, xiaohua tian ieee transactions on networking ton ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2026</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Enhancing Wi-Fi RSS With Near-Field Reflective Surface</h3>
+            <p class="pub-authors">Linling Zhong, Mingwei Ouyang, Fengyuan Zhu, Bingbing Wang, Tao Qiang, <strong class="self">Meng Jin</strong>, Yuanming Shi, Yunlong Lu, Xiaohua Tian</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Networking</span>
+              <span class="tag">TON</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2025" data-search="2025 journal wireless sensing for material identification: a survey yande chen, chongzhi xu, kexin li, jia zhang, xiuzhen guo, meng jin, xiaolong zheng, yuan he ieee communications surveys &amp; tutorials ">
+          <div class="pub-rail">
+            <span class="pub-year">2025</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Wireless Sensing for Material Identification: A Survey</h3>
+            <p class="pub-authors">Yande Chen, Chongzhi Xu, Kexin Li, Jia Zhang, Xiuzhen Guo, <strong class="self">Meng Jin</strong>, Xiaolong Zheng, Yuan He</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Communications Surveys &amp; Tutorials</span>
+              
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2025" data-search="2025 journal inductor-free lora backscatter fengyuan zhu, jiaquan he, jiajun lin, yifan qin, bingbing wang, qilong di, meng jin, xiaohua tian ieee transactions on networking ton ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2025</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Inductor-Free LoRa Backscatter</h3>
+            <p class="pub-authors">Fengyuan Zhu, Jiaquan He, Jiajun Lin, Yifan Qin, Bingbing Wang, Qilong Di, <strong class="self">Meng Jin</strong>, Xiaohua Tian</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Networking</span>
+              <span class="tag">TON</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2025" data-search="2025 journal constellation mapping for frequency-agile ofdm backscatter network bingbing wang, wenhui li, fengyuan zhu, jiazhen lei, zeming yang, linling zhong, meng jin, xiaohua tian ieee transactions on networking ton ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2025</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Constellation Mapping for Frequency-Agile OFDM Backscatter Network</h3>
+            <p class="pub-authors">Bingbing Wang, Wenhui Li, Fengyuan Zhu, Jiazhen Lei, Zeming Yang, Linling Zhong, <strong class="self">Meng Jin</strong>, Xiaohua Tian</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Networking</span>
+              <span class="tag">TON</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2024" data-search="2024 journal enabling dual-band wi-fi backscatter bingbing wang, fengyuan zhu, linling zhong, meng jin*, xinbing wang, cailian chen, xinping guan, chenghu zhou, xiaohua tian ieee transactions on mobile computing tmc ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2024</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Enabling Dual-band Wi-Fi Backscatter</h3>
+            <p class="pub-authors">Bingbing Wang, Fengyuan Zhu, Linling Zhong, <strong class="self">Meng Jin</strong><sup class="corr-mark" title="Corresponding author">*</sup>, Xinbing Wang, Cailian Chen, Xinping Guan, Chenghu Zhou, Xiaohua Tian</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Mobile Computing</span>
+              <span class="tag">TMC</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2024" data-search="2024 journal graph based rfid grouping for fast and robust inventory tracking meng jin, kexin li, xiaohua tian, xinbing wang, chenghu zhou ieee transactions on mobile computing tmc ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2024</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Graph Based RFID Grouping for Fast and Robust Inventory Tracking</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Kexin Li, Xiaohua Tian, Xinbing Wang, Chenghu Zhou</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Mobile Computing</span>
+              <span class="tag">TMC</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2024" data-search="2024 journal fine-grained uhf rfid localization for robotics meng jin, shun yao, kexin li, xiaohua tian, xinbing wang, chenghu zhou, xinde cao ieee transactions on networking ton ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2024</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Fine-Grained UHF RFID Localization for Robotics</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Shun Yao, Kexin Li, Xiaohua Tian, Xinbing Wang, Chenghu Zhou, Xinde Cao</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Networking</span>
+              <span class="tag">TON</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2024" data-search="2024 journal covert communication with acoustic noise meng jin, yuan he, yunhao liu, xinbing wang ieee transactions on networking ton ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2024</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Covert Communication with Acoustic Noise</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Yuan He, Yunhao Liu, Xinbing Wang</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Networking</span>
+              <span class="tag">TON</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2024" data-search="2024 journal intra-band lte backscatter wenhui li, meng jin, xiaohua tian journal of communications and information networks jcin">
+          <div class="pub-rail">
+            <span class="pub-year">2024</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Intra-Band LTE Backscatter</h3>
+            <p class="pub-authors">Wenhui Li, <strong class="self">Meng Jin</strong>, Xiaohua Tian</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">Journal of Communications and Information Networks</span>
+              <span class="tag">JCIN</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2024" data-search="2024 journal stablefp: nn-based hardware fingerprint extractor for lora device identification qianwu chen, mingqi xie, meng jin, xiaohua tian journal of communications and information networks jcin">
+          <div class="pub-rail">
+            <span class="pub-year">2024</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">StableFP: NN-Based Hardware Fingerprint Extractor for LoRa Device Identification</h3>
+            <p class="pub-authors">Qianwu Chen, Mingqi Xie, <strong class="self">Meng Jin</strong>, Xiaohua Tian</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">Journal of Communications and Information Networks</span>
+              <span class="tag">JCIN</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2023" data-search="2023 journal key agreement on iot devices with echo profiling meng jin*, xinbing wang, chenghu zhou ieee transactions on networking ton ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2023</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Key Agreement on IoT Devices with Echo Profiling</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong><sup class="corr-mark" title="Corresponding author">*</sup>, Xinbing Wang, Chenghu Zhou</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Networking</span>
+              <span class="tag">TON</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2022" data-search="2022 journal versatile rfid-based sensing: model, algorithm, and applications meng jin, yuan he, songzhen yang, yunhao liu, li yan, yuyi sun ieee transactions on mobile computing , accepted tmc ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2022</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Versatile RFID-based Sensing: Model, Algorithm, and Applications</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Yuan He, Songzhen Yang, Yunhao Liu, Li Yan, Yuyi Sun</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Mobile Computing , Accepted</span>
+              <span class="tag">TMC</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2022" data-search="2022 journal continuous gaze tracking with implicit saliency-aware calibration on mobile devices songzhou yang, meng jin, yuan he ieee transactions on mobile computing , accepted tmc ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2022</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Continuous Gaze Tracking With Implicit Saliency-Aware Calibration on Mobile Devices</h3>
+            <p class="pub-authors">Songzhou Yang, <strong class="self">Meng Jin</strong>, Yuan He</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Mobile Computing , Accepted</span>
+              <span class="tag">TMC</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2021" data-search="2021 journal measuring micrometer-level vibrations with mmwave radar junchen guo, yuan he, chengkun jiang, meng jin, shuai li, jia zhang, rui xi, yunhao liu ieee transactions on mobile computing tmc ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2021</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Measuring Micrometer-Level Vibrations with mmWave Radar</h3>
+            <p class="pub-authors">Junchen Guo, Yuan He, Chengkun Jiang, <strong class="self">Meng Jin</strong>, Shuai Li, Jia Zhang, Rui Xi, Yunhao Liu</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Mobile Computing</span>
+              <span class="tag">TMC</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2021" data-search="2021 journal parallel backscatter: channel estimation and beyond meng jin, yuan he, chengkun jiang, yunhao liu ieee transactions on networking ton ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2021</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Parallel Backscatter: Channel Estimation and Beyond</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Yuan He, Chengkun Jiang, Yunhao Liu</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Networking</span>
+              <span class="tag">TON</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2020" data-search="2020 journal parallel backscatter in the wild: when burstiness and randomness play with you meng jin, yuan he, xin meng, dingyi fang, xiaojiang chen ieee transactions on networking ton ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2020</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Parallel Backscatter in the Wild: When Burstiness and Randomness Play with You</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Yuan He, Xin Meng, Dingyi Fang, Xiaojiang Chen</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Networking</span>
+              <span class="tag">TON</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2020" data-search="2020 journal exploiting interference fingerprints for predictable wireless concurrency meng jin, yuan he, xiaolong zheng, dingyi fang, dan xu, tianzhang xing, xiaojiang chen ieee transactions on mobile computing tmc ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2020</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Exploiting Interference Fingerprints for Predictable Wireless Concurrency</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Yuan He, Xiaolong Zheng, Dingyi Fang, Dan Xu, Tianzhang Xing, Xiaojiang Chen</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Mobile Computing</span>
+              <span class="tag">TMC</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2020" data-search="2020 journal red: rfid-based eccentricity detection for high-speed rotating machinery yuan he, yilun zheng, meng jin, songzhen yang, yunhao liu ieee transactions on mobile computing tmc ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2020</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">RED: RFID-based Eccentricity Detection for High-speed Rotating Machinery</h3>
+            <p class="pub-authors">Yuan He, Yilun Zheng, <strong class="self">Meng Jin</strong>, Songzhen Yang, Yunhao Liu</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Mobile Computing</span>
+              <span class="tag">TMC</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2019" data-search="2019 journal fliptracer: practical parallel decoding for backscatter communication meng jin, yuan he, xin meng, yilun zheng, dingyi fang, xiaojiang chen ieee transactions on networking ton ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2019</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">FlipTracer: Practical Parallel Decoding for Backscatter Communication</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Yuan He, Xin Meng, Yilun Zheng, Dingyi Fang, Xiaojiang Chen</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Networking</span>
+              <span class="tag">TON</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="journal" data-year="2018" data-search="2018 journal iguard: a real-time anti-theft system for smartphones meng jin, yuan he, dingyi fang, xiaojiang chen, xin meng, tianzhang xing ieee transactions on mobile computing tmc ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2018</span>
+            <span class="pub-kind">Journal</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">iGuard: A Real-Time Anti-Theft System for Smartphones</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Yuan He, Dingyi Fang, Xiaojiang Chen, Xin Meng, Tianzhang Xing</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Transactions on Mobile Computing</span>
+              <span class="tag">TMC</span><span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2027" data-search="2027 conference train once, sense anywhere: rethinking body-area backscatter networks mingqi xie, zeyu chen, kai fan, tingchao fan, bolin chu, qinyu wang, bin lu, xinbing wang, meng jin* ieee infocom ccf-a accepted">
+          <div class="pub-rail">
+            <span class="pub-year">2027</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Train Once, Sense Anywhere: Rethinking Body-Area Backscatter Networks</h3>
+            <p class="pub-authors">Mingqi Xie, Zeyu Chen, Kai Fan, Tingchao Fan, Bolin Chu, Qinyu Wang, Bin Lu, Xinbing Wang, <strong class="self">Meng Jin</strong><sup class="corr-mark" title="Corresponding author">*</sup></p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE INFOCOM</span>
+              <span class="tag tag-ccf-a">CCF-A</span><span class="tag">Accepted</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2026" data-search="2026 conference gr1: reinforcement-enhanced llm for geoscience reasoning yule xie, jiaxin ding, cheng deng, shiqing gao, junran zhang, sibo zhang, zeyuan wang, ke wu, xin ding, luoyi fu, meng jin, xinbing wang acl findings">
+          <div class="pub-rail">
+            <span class="pub-year">2026</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">GR1: Reinforcement-Enhanced LLM for Geoscience Reasoning</h3>
+            <p class="pub-authors">Yule Xie, Jiaxin Ding, Cheng Deng, Shiqing Gao, Junran Zhang, Sibo Zhang, Zeyuan Wang, Ke Wu, Xin Ding, Luoyi Fu, <strong class="self">Meng Jin</strong>, Xinbing Wang</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACL</span>
+              <span class="tag">Findings</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2026" data-search="2026 conference one llm token for explicit graph structural understanding jingyao wu, bin lu, zijun di, xiaoying gan, meng jin, luoyi fu, xinbing wang, chenghu zhou iclr ">
+          <div class="pub-rail">
+            <span class="pub-year">2026</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">One LLM Token for Explicit Graph Structural Understanding</h3>
+            <p class="pub-authors">Jingyao Wu, Bin Lu, Zijun Di, Xiaoying Gan, <strong class="self">Meng Jin</strong>, Luoyi Fu, Xinbing Wang, Chenghu Zhou</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ICLR</span>
+              
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2026" data-search="2026 conference oceanverse: evaluable 4d ocean element reconstruction dataset under realistic sparsity bin lu, jingjing shen, ze zhao, jianping zhou, haonan qi, luyu han, xiaoying gan, meng jin, lei zhou, luoyi fu, xinbing wang, chenghu zhou acm kdd ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2026</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">OceanVerse: Evaluable 4D Ocean Element Reconstruction Dataset under Realistic Sparsity</h3>
+            <p class="pub-authors">Bin Lu, Jingjing Shen, Ze Zhao, Jianping Zhou, Haonan Qi, Luyu Han, Xiaoying Gan, <strong class="self">Meng Jin</strong>, Lei Zhou, Luoyi Fu, Xinbing Wang, Chenghu Zhou</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM KDD</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2026" data-search="2026 conference compass: navigating global marine lead data integration through expert-guided llm agent yiming liu, bin lu, meng jin, ziyuan sang, shuo jiang, lei zhou, xinbing wang, chenghu zhou, jing zhang acm kdd ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2026</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Compass: Navigating Global Marine Lead Data Integration through Expert-Guided LLM Agent</h3>
+            <p class="pub-authors">Yiming Liu, Bin Lu, <strong class="self">Meng Jin</strong>, Ziyuan Sang, Shuo Jiang, Lei Zhou, Xinbing Wang, Chenghu Zhou, Jing Zhang</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM KDD</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2026" data-search="2026 conference hybrid graph learning reconstructs global ocean oxygen spatiotemporal changes bin lu, luyu han, ze zhao, jingjing shen, haonan qi, xiaoying gan, lei zhou, meng jin, lixin qu, yuntao zhou, luoyi fu, xinbing wang, chenghu zhou, jing zhang acm kdd ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2026</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Hybrid Graph Learning Reconstructs Global Ocean Oxygen Spatiotemporal Changes</h3>
+            <p class="pub-authors">Bin Lu, Luyu Han, Ze Zhao, Jingjing Shen, Haonan Qi, Xiaoying Gan, Lei Zhou, <strong class="self">Meng Jin</strong>, Lixin Qu, Yuntao Zhou, Luoyi Fu, Xinbing Wang, Chenghu Zhou, Jing Zhang</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM KDD</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2026" data-search="2026 conference from surface to depth: diagnosing ocean vertical velocity with 3d frequency operator haonan qi, bin lu, yimian hu, ze zhao, meng jin, lixin qu, shuai li, shizhen zhao, lei zhou, xiaoying gan, xinbing wang, chenghu zhou acm kdd ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2026</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">From Surface to Depth: Diagnosing Ocean Vertical Velocity with 3D Frequency Operator</h3>
+            <p class="pub-authors">Haonan Qi, Bin Lu, Yimian Hu, Ze Zhao, <strong class="self">Meng Jin</strong>, Lixin Qu, Shuai Li, Shizhen Zhao, Lei Zhou, Xiaoying Gan, Xinbing Wang, Chenghu Zhou</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM KDD</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2026" data-search="2026 conference enabling active sensing with zero-power components mingqi xie, qinyu wang, meng jin*, fengyuan zhu, jiaxin ding, xinbing wang, chenghu zhou acm sensys ccf-b">
+          <div class="pub-rail">
+            <span class="pub-year">2026</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Enabling Active Sensing with Zero-Power Components</h3>
+            <p class="pub-authors">Mingqi Xie, Qinyu Wang, <strong class="self">Meng Jin</strong><sup class="corr-mark" title="Corresponding author">*</sup>, Fengyuan Zhu, Jiaxin Ding, Xinbing Wang, Chenghu Zhou</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM SenSys</span>
+              <span class="tag tag-ccf-b">CCF-B</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2025" data-search="2025 conference quinid: enabling fdma-based fully parallel rfid with frequency-selective antenna xin na, jia zhang, jiacheng zhang, xiuzhen guo, yang zou, meng jin, yimiao sun, yunhao liu, yuan he acm mobicom ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2025</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">QuinID: Enabling FDMA-Based Fully Parallel RFID with Frequency-Selective Antenna</h3>
+            <p class="pub-authors">Xin Na, Jia Zhang, Jiacheng Zhang, Xiuzhen Guo, Yang Zou, <strong class="self">Meng Jin</strong>, Yimiao Sun, Yunhao Liu, Yuan He</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM MobiCom</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2025" data-search="2025 conference wook: enabling high-throughput wi-fi downlink with ultra-low power bingbing wang, zeming yang, wenhui li, linling zhong, fengyuan zhu, jiazhen lei, jianyu luo, meng jin, xiaohua tian acm mobicom ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2025</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Wook: Enabling High-Throughput Wi-Fi Downlink with Ultra-Low Power</h3>
+            <p class="pub-authors">Bingbing Wang, Zeming Yang, Wenhui Li, Linling Zhong, Fengyuan Zhu, Jiazhen Lei, Jianyu Luo, <strong class="self">Meng Jin</strong>, Xiaohua Tian</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM MobiCom</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2024" data-search="2024 conference enabling high-rate backscatter sensing at scale mingqi xie, meng jin*, fengyuan zhu, yuzhe zhang, xiaohua tian, xinbing wang, chenghu zhou acm mobicom ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2024</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Enabling High-rate Backscatter Sensing at Scale</h3>
+            <p class="pub-authors">Mingqi Xie, <strong class="self">Meng Jin</strong><sup class="corr-mark" title="Corresponding author">*</sup>, Fengyuan Zhu, Yuzhe Zhang, Xiaohua Tian, Xinbing Wang, Chenghu Zhou</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM MobiCom</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2024" data-search="2024 conference waving hand as infrared source for ubiquitous gas sensing zimo liao, meng jin*, shun an, chaoyue niu, fan wu, tao deng, guihai chen acm ubicomp ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2024</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Waving Hand as Infrared Source for Ubiquitous Gas Sensing</h3>
+            <p class="pub-authors">Zimo Liao, <strong class="self">Meng Jin</strong><sup class="corr-mark" title="Corresponding author">*</sup>, Shun An, Chaoyue Niu, Fan Wu, Tao Deng, Guihai Chen</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM UbiComp</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2024" data-search="2024 conference frequency-agile ofdm backscatter bingbing wang, fengyuan zhu, wenhui li, zeming yang, meng jin, xiaohua tian acm mobisys ccf-b">
+          <div class="pub-rail">
+            <span class="pub-year">2024</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Frequency-agile OFDM Backscatter</h3>
+            <p class="pub-authors">Bingbing Wang, Fengyuan Zhu, Wenhui Li, Zeming Yang, <strong class="self">Meng Jin</strong>, Xiaohua Tian</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM MobiSys</span>
+              <span class="tag tag-ccf-b">CCF-B</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2024" data-search="2024 conference rfinder: pinpoint the invisible rfid tags in the prefabricated buildings jiacheng zhang, meng jin, yimiao sun, weiguo wang, jia zhang, xin na, xiuzhen guo, yuan he ewsn ">
+          <div class="pub-rail">
+            <span class="pub-year">2024</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">RFinder: Pinpoint the Invisible RFID Tags in the Prefabricated Buildings</h3>
+            <p class="pub-authors">Jiacheng Zhang, <strong class="self">Meng Jin</strong>, Yimiao Sun, Weiguo Wang, Jia Zhang, Xin Na, Xiuzhen Guo, Yuan He</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">EWSN</span>
+              
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2024" data-search="2024 conference large-scale batteryless sensing meng jin, mingqi xie, xinbing wang acm tur-c poster">
+          <div class="pub-rail">
+            <span class="pub-year">2024</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Large-scale Batteryless Sensing</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Mingqi Xie, Xinbing Wang</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM TUR-C</span>
+              <span class="tag">Poster</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2023" data-search="2023 conference meta-speaker: acoustic source projection by exploiting air nonlinearity weiguo wang, yuan he, meng jin, yimiao sun, xiuzhen guo acm mobicom ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2023</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Meta-Speaker: Acoustic Source Projection by Exploiting Air Nonlinearity</h3>
+            <p class="pub-authors">Weiguo Wang, Yuan He, <strong class="self">Meng Jin</strong>, Yimiao Sun, Xiuzhen Guo</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM MobiCom</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2023" data-search="2023 conference fast, fine-grained, and robust grouping of rfids meng jin*, kexin li, xiaohua tian, xinbing wang, chenghu zhou acm mobicom ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2023</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Fast, Fine-grained, and Robust Grouping of RFIDs</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong><sup class="corr-mark" title="Corresponding author">*</sup>, Kexin Li, Xiaohua Tian, Xinbing Wang, Chenghu Zhou</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM MobiCom</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              <a class="pub-pdf" href="https://github.com/yume-sjtu/yume-sjtu.github.io/raw/gh-pages/papers/TaGroup.pdf" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2023" data-search="2023 conference towards spatial selection transmission for low-end iot devices with spotsound tingchao fan, huangwei wu, meng jin*, tao chen, longfei shangguan, xinbing wang, chenghu zhou acm mobicom ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2023</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Towards Spatial Selection Transmission for Low-end IoT devices with SpotSound</h3>
+            <p class="pub-authors">Tingchao Fan, Huangwei Wu, <strong class="self">Meng Jin</strong><sup class="corr-mark" title="Corresponding author">*</sup>, Tao Chen, Longfei Shangguan, Xinbing Wang, Chenghu Zhou</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM MobiCom</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              <a class="pub-pdf" href="https://github.com/yume-sjtu/yume-sjtu.github.io/raw/gh-pages/papers/SpotSound.pdf" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2023" data-search="2023 conference smartshell: a near-field reflective surface enhancing rss linling zhong, mingwei ouyang, fengyuan zhu, meng jin, xinbing wang, xinping guan, chenghu zhou, xiaohua tian acm mobisys ccf-b">
+          <div class="pub-rail">
+            <span class="pub-year">2023</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">SmartShell: A Near-Field Reflective Surface Enhancing RSS</h3>
+            <p class="pub-authors">Linling Zhong, Mingwei Ouyang, Fengyuan Zhu, <strong class="self">Meng Jin</strong>, Xinbing Wang, Xinping Guan, Chenghu Zhou, Xiaohua Tian</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM MobiSys</span>
+              <span class="tag tag-ccf-b">CCF-B</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2022" data-search="2022 conference a passive eye-in-hand “camera” for miniature robots meng jin*,  shun yao, kexin li, xiaohua tian, xinbing wang, chenghu zhou, xinde cao acm sensys ccf-b 清华a类">
+          <div class="pub-rail">
+            <span class="pub-year">2022</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">A Passive Eye-in-Hand “Camera” for Miniature Robots</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong><sup class="corr-mark" title="Corresponding author">*</sup>,  Shun Yao, Kexin Li, Xiaohua Tian, Xinbing Wang, Chenghu Zhou, Xinde Cao</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM SenSys</span>
+              <span class="tag tag-ccf-b">CCF-B</span><span class="tag">清华A类</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2022" data-search="2022 conference towards ultra-low power ofdma downlink demodulation fengyuan zhu, luwei feng, meng jin, xiaohua tian, xinbing wang, chenghu zhou acm sensys ccf-b 清华a类">
+          <div class="pub-rail">
+            <span class="pub-year">2022</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Towards Ultra-low Power OFDMA Downlink Demodulation</h3>
+            <p class="pub-authors">Fengyuan Zhu, Luwei Feng, <strong class="self">Meng Jin</strong>, Xiaohua Tian, Xinbing Wang, Chenghu Zhou</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM SenSys</span>
+              <span class="tag tag-ccf-b">CCF-B</span><span class="tag">清华A类</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2022" data-search="2022 conference furtively connecting iot devices with acoustic noise meng jin*, yuan he, yunhao liu, xinbing wang acm/ieee ipsn ccf-b 清华a类">
+          <div class="pub-rail">
+            <span class="pub-year">2022</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Furtively Connecting IoT Devices with Acoustic Noise</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong><sup class="corr-mark" title="Corresponding author">*</sup>, Yuan He, Yunhao Liu, Xinbing Wang</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM/IEEE IPSN</span>
+              <span class="tag tag-ccf-b">CCF-B</span><span class="tag">清华A类</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2022" data-search="2022 conference pairing iot devices with spatial keys meng jin*, xinbing wang acm/ieee ipsn ccf-b 清华a类">
+          <div class="pub-rail">
+            <span class="pub-year">2022</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Pairing IoT Devices with Spatial Keys</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong><sup class="corr-mark" title="Corresponding author">*</sup>, Xinbing Wang</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM/IEEE IPSN</span>
+              <span class="tag tag-ccf-b">CCF-B</span><span class="tag">清华A类</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2022" data-search="2022 conference smartisch: an interference-aware engine for ieee 802.15.4e-based networks zihao yu, xin na, carlo alberto boano, yuan he, xiuzhen guo, pengyu li, meng jin acm/ieee ipsn ccf-b 清华a类">
+          <div class="pub-rail">
+            <span class="pub-year">2022</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">SmarTiSCH: An Interference-Aware Engine for IEEE 802.15.4e-based Networks</h3>
+            <p class="pub-authors">Zihao yu, Xin Na, Carlo Alberto Boano, Yuan He, Xiuzhen Guo, Pengyu Li, <strong class="self">Meng Jin</strong></p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM/IEEE IPSN</span>
+              <span class="tag tag-ccf-b">CCF-B</span><span class="tag">清华A类</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2022" data-search="2022 conference enabling software-defined phy for backscatter networks fengyuan zhu, mingwei ouyang, luwei feng, yaoyu liu, xiaohua tian, meng jin, dongyao chen, xinbing wang. mobisys ccf-b 清华a类">
+          <div class="pub-rail">
+            <span class="pub-year">2022</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Enabling software-defined PHY for backscatter networks</h3>
+            <p class="pub-authors">Fengyuan Zhu, Mingwei Ouyang, Luwei Feng, Yaoyu Liu, Xiaohua Tian, <strong class="self">Meng Jin</strong>, Dongyao Chen, Xinbing Wang.</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">MobiSys</span>
+              <span class="tag tag-ccf-b">CCF-B</span><span class="tag">清华A类</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2021" data-search="2021 conference dancing waltz with ghosts: measuring sub-mm-level 2d rotor orbit with a single mmwave radar junchen guo, meng jin, yuan he, yunhao liu ieee/acm ipsn ccf-b 清华a类">
+          <div class="pub-rail">
+            <span class="pub-year">2021</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Dancing Waltz with Ghosts: Measuring Sub-mm-Level 2D Rotor Orbit with a Single mmWave Radar</h3>
+            <p class="pub-authors">Junchen Guo, <strong class="self">Meng Jin</strong>, Yuan He, Yunhao Liu</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE/ACM IPSN</span>
+              <span class="tag tag-ccf-b">CCF-B</span><span class="tag">清华A类</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2021" data-search="2021 conference rf-prism: versatile rfid-based sensing through phase disentangling songzhen yang, meng jin, yuan he, yunhao liu ieee icdcs ccf-b">
+          <div class="pub-rail">
+            <span class="pub-year">2021</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">RF-Prism: Versatile RFID-based Sensing through Phase Disentangling</h3>
+            <p class="pub-authors">Songzhen Yang, <strong class="self">Meng Jin</strong>, Yuan He, Yunhao Liu</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE ICDCS</span>
+              <span class="tag tag-ccf-b">CCF-B</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2021" data-search="2021 conference vgaze: implicit saliency-aware calibration for continuous gaze tracking on mobile devices songzhou yang, yuan he, meng jin. ieee infocom ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2021</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">vGaze: Implicit Saliency-Aware Calibration for Continuous Gaze Tracking on Mobile Devices</h3>
+            <p class="pub-authors">Songzhou Yang, Yuan He, <strong class="self">Meng Jin</strong>.</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE INFOCOM</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2021" data-search="2021 conference bicord: bidirectional coordination among coexisting wireless devices zihao yu, pengyu li, carlo alberto boano, yuan he, xiuzhen guo, xiaolong zheng and meng jin. ieee icdcs ccf-b">
+          <div class="pub-rail">
+            <span class="pub-year">2021</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">BiCord: Bidirectional Coordination among Coexisting Wireless Devices</h3>
+            <p class="pub-authors">Zihao Yu, Pengyu Li, Carlo Alberto Boano, Yuan He, Xiuzhen Guo, Xiaolong Zheng and <strong class="self">Meng Jin</strong>.</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE ICDCS</span>
+              <span class="tag tag-ccf-b">CCF-B</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2020" data-search="2020 conference fireworks: channel estimation of parallel backscattered signals meng jin, yuan he, chengkun jiang, yunhao liu acm ipsn ccf-b 清华a类">
+          <div class="pub-rail">
+            <span class="pub-year">2020</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Fireworks: Channel Estimation of Parallel Backscattered Signals</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Yuan He, Chengkun Jiang, Yunhao Liu</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM IPSN</span>
+              <span class="tag tag-ccf-b">CCF-B</span><span class="tag">清华A类</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2020" data-search="2020 conference mmvib: micrometer-level vibration measurement with mmwave radar chengkun jiang, junchen guo, yuan he, meng jin, shuai li, yunhao liu acm mobicom ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2020</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">mmVib: Micrometer-Level Vibration Measurement with mmWave Radar</h3>
+            <p class="pub-authors">Chengkun Jiang, Junchen Guo, Yuan He, <strong class="self">Meng Jin</strong>, Shuai Li, Yunhao Liu</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM MobiCom</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2019" data-search="2019 conference twinleak: rfid-based liquid leakage detection in industrial environments junchen guo, ting wang, yuan he, meng jin, chengkun jiang, yunhao liu ieee infocom ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2019</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">TwinLeak: RFID-based Liquid Leakage Detection in Industrial Environments</h3>
+            <p class="pub-authors">Junchen Guo, Ting Wang, Yuan He, <strong class="self">Meng Jin</strong>, Chengkun Jiang, Yunhao Liu</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE INFOCOM</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2018" data-search="2018 conference parallel backscatter in the wild: when burstiness and randomness play with you meng jin, yuan he, xin meng, dingyi fang, xiaojiang chen acm mobicom ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2018</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Parallel Backscatter in the Wild: When Burstiness and Randomness Play with You</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Yuan He, Xin Meng, Dingyi Fang, Xiaojiang Chen</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM MobiCom</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2018" data-search="2018 conference canon: exploiting channel diversity for reliable parallel decoding in backscatter communication chengkun jiang, yuan he, meng jin, xiaolong zheng, junchen guo ieee icnp ccf-b 清华a类">
+          <div class="pub-rail">
+            <span class="pub-year">2018</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Canon: Exploiting Channel Diversity for Reliable Parallel Decoding in Backscatter Communication</h3>
+            <p class="pub-authors">Chengkun Jiang, Yuan He, <strong class="self">Meng Jin</strong>, Xiaolong Zheng, Junchen Guo</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE ICNP</span>
+              <span class="tag tag-ccf-b">CCF-B</span><span class="tag">清华A类</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2018" data-search="2018 conference red: rfid-based eccentricity detection for high-speed rotating machinery yilun zheng, yuan he, meng jin, xiaolong zheng, yunhao liu ieee infocom ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2018</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">RED: RFID-based Eccentricity Detection for High-speed Rotating Machinery</h3>
+            <p class="pub-authors">Yilun Zheng, Yuan He, <strong class="self">Meng Jin</strong>, Xiaolong Zheng, Yunhao Liu</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE INFOCOM</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2017" data-search="2017 conference fliptracer: practical parallel decoding for backscatter communication meng jin, yuan he, xin meng, yilun zheng, dingyi fang, xiaojiang chen acm mobicom ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2017</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">FlipTracer: Practical Parallel Decoding for Backscatter Communication</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Yuan He, Xin Meng, Yilun Zheng, Dingyi Fang, Xiaojiang Chen</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM MobiCom</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2017" data-search="2017 conference iguard: a real-time anti-theft system for smartphones meng jin, yuan he, dingyi fang, xiaojiang chen, xin meng, tianzhang xing ieee infocom ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2017</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">iGuard: A Real-Time Anti-Theft System for Smartphones</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Yuan He, Dingyi Fang, Xiaojiang Chen, Xin Meng, Tianzhang Xing</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE INFOCOM</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2016" data-search="2016 conference dualsync: taming clock skew variation for synchronization in low-power wireless networks meng jin, tianzhang xing, xiaojiang chen, xin meng, dingyi fang, yuan he ieee infocom ccf-a">
+          <div class="pub-rail">
+            <span class="pub-year">2016</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">DualSync: Taming Clock Skew Variation for Synchronization in Low-Power Wireless Networks</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Tianzhang Xing, Xiaojiang Chen, Xin Meng, Dingyi Fang, Yuan He</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE INFOCOM</span>
+              <span class="tag tag-ccf-a">CCF-A</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2016" data-search="2016 conference smoggy-link: fingerprinting interference for predictable wireless concurrency meng jin, yuan he, xiaolong zheng, dingyi fang, dan xu, tianzhang xing, xiaojiang chen ieee icnp ccf-b 清华a类">
+          <div class="pub-rail">
+            <span class="pub-year">2016</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Smoggy-Link: Fingerprinting Interference for Predictable Wireless Concurrency</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Yuan He, Xiaolong Zheng, Dingyi Fang, Dan Xu, Tianzhang Xing, Xiaojiang Chen</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE ICNP</span>
+              <span class="tag tag-ccf-b">CCF-B</span><span class="tag">清华A类</span>
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2015" data-search="2015 conference an insomnia therapy for clock synchronization in wireless sensor networks meng jin, dingyi fang, xiaojiang chen, lin cai, zhe yang, zhanyong tang. acm mobicom poster session ">
+          <div class="pub-rail">
+            <span class="pub-year">2015</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">An Insomnia Therapy for Clock Synchronization in Wireless Sensor Networks</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Dingyi Fang, Xiaojiang Chen, Lin Cai, Zhe Yang, Zhanyong Tang.</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM MobiCom Poster Session</span>
+              
+              
+            </div>
+          </div>
+        </article>
+        <article class="pub-item" data-kind="conference" data-year="2014" data-search="2014 conference environment-adaptive clock calibration for wireless sensor networks meng jin, dingyi fang, xiaojiang chen, zhe yang, chen liu, and xiaoyan yin. acm mobihoc poster session ">
+          <div class="pub-rail">
+            <span class="pub-year">2014</span>
+            <span class="pub-kind">Conference</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">Environment-Adaptive Clock Calibration for Wireless Sensor Networks</h3>
+            <p class="pub-authors"><strong class="self">Meng Jin</strong>, Dingyi Fang, Xiaojiang Chen, Zhe Yang, Chen Liu, and Xiaoyan Yin.</p>
+            <div class="pub-meta-row">
+              <span class="pub-venue">ACM MobiHoc Poster Session</span>
+              
+              
+            </div>
+          </div>
+        </article>
+        </div>
+        <p class="pub-empty" id="pub-empty" hidden>No publications match your search.</p>
+      </div>
+    </section>
+
+    <section class="section" id="awards" aria-labelledby="awards-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">05 — Recognition</span>
+          <h2 id="awards-title">Awards &amp; <em>grants</em></h2>
+        </div>
+
+        <div class="two-col">
+          <div class="reveal">
+            <h3 class="subhead">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v4a4 4 0 0 1-8 0Z"></path><path d="M8 6H5a2 2 0 0 0 2 3M16 6h3a2 2 0 0 1-2 3M12 12v4M8.5 20h7M10 16h4"></path></svg>
+              Awards
+            </h3>
+            <div class="award-list">
+              <article class="award-card">
+                <span class="award-year">2023</span>
+                <div class="award-body">
+                  <strong>ACM China Rising Star Award</strong>
+                  <span>2023 ACM 中国新星奖</span>
+                </div>
+              </article>
+              <article class="award-card">
+                <span class="award-year">2019</span>
+                <div class="award-body">
+                  <strong>ACM China Doctoral Dissertation Award</strong>
+                  <span>2019 ACM 中国优秀博士论文奖</span>
+                </div>
+              </article>
+              <article class="award-card">
+                <span class="award-year">2019</span>
+                <div class="award-body">
+                  <strong>CCF Outstanding Doctoral Dissertation Award</strong>
+                  <span>2019 CCF 优秀博士论文奖</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <h3 class="subhead">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 10 8-5 8 5-8 5-8-5Z"></path><path d="m4 14 8 5 8-5"></path></svg>
+              Grants
+            </h3>
+            <div class="grant-list">
+              <article class="grant-card">
+                <div class="grant-meta">
+                  <span class="grant-role">Principal Investigator</span>
+                  <span class="grant-id">NSFC No. 62272293</span>
+                  <span class="grant-period">2023.01 — 2026.12</span>
+                </div>
+                <div class="grant-body">
+                  <strong>Research on Backscatter Sensing for Fine-Grained Robotics</strong>
+                  <p>复杂环境下面向机器人的高精度多维无源感知技术研究</p>
+                </div>
+              </article>
+              <article class="grant-card">
+                <div class="grant-meta">
+                  <span class="grant-role">Principal Investigator</span>
+                  <span class="grant-id">NSFC No. 61902213</span>
+                  <span class="grant-period">2020.01 — 2022.12</span>
+                </div>
+                <div class="grant-body">
+                  <strong>Parallel Decoding for Backscatter Communication</strong>
+                  <p>面向无源感知网络的并发后向散射技术研究</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="students" aria-labelledby="students-title">
+      <div class="container">
+        <div class="cta-card reveal">
+          <div class="cta-copy">
+            <span class="eyebrow">Prospective Students</span>
+            <h2 id="students-title">Let's build the future of <em>ubiquitous sensing</em> together.</h2>
+            <p>I am always looking for self-motivated students who are interested in pursuing a master's or Ph.D. degree in the broad areas of IoT, wireless communication, and ubiquitous computing. Please send me an email if you are interested.</p>
+          </div>
+          <a class="btn btn-light" href="mailto:jinm@sjtu.edu.cn?subject=Prospective%20Student%20Inquiry">
+            Send an email
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img class="footer-logo" src="./SJTU_LOGO.png" alt="Shanghai Jiao Tong University logo" width="52" height="52">
+        <div>
+          <strong>Meng Jin</strong>
+          <p>School of Artificial Intelligence<br>Shanghai Jiao Tong University</p>
+        </div>
+      </div>
+
+      <div class="footer-contact">
+        <span class="eyebrow">Contact</span>
+        <a href="mailto:jinm@sjtu.edu.cn">jinm@sjtu.edu.cn</a>
+        <p>SEIEE Bldg, 1-437, Shanghai Jiao Tong University,<br>800 Dongchuan Rd., Shanghai</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#awards">Awards &amp; Grants</a>
+        <a href="#students">Prospective Students</a>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 Meng Jin. All rights reserved.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"></path></svg>
+  </button>
+
+  <script src="./assets/main.js"></script>
+</body>
+</html>
