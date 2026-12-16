@@ -53,7 +53,7 @@ I am always looking for self-motivated students who are interested in pursuing a
 \* Corresponding author
 
 ### Journal:  
-1.	Tingchao Fan, Mingqi Xie, **Meng Jin**, “DyniaPHY: DL-Based Interference-Adaptive Physical Layer for IoT Networks”, Journal of Communications and Information Networks (JCIN). 2026
+1.	Tingchao Fan, Mingqi Xie, **Meng Jin**, “DyniaPHY: DL-Based Interference-Adaptive Physical Layer for IoT Networks”, Journal of Communications and Information Networks (JCIN, 中国通信学会T1). 2026
 2.	Huangwei Wu, Weiguo Wang, **Meng Jin***, Zhuxuan He, Qi Cao, Xinbing Wang, Chenghu Zhou, “Enabling “See-and-Point” Communication Between Robots”, IEEE Transactions on Mobile Computing (TMC, CCF-A). 2026
 3.	Huangwei Wu, Tingchao Fan, **Meng Jin***, Tao Chen, Xinbing Wang, Chenghu Zhou, “Neural-Enhanced Modulation for Spatial Selective Transmission on Low-End IoT Devices”, IEEE Transactions on Networking (TON, CCF-A). 2026
 4.	Mingqi Xie, **Meng Jin***, Fengyuan Zhu, Yuzhe Zhang, Xiaohua Tian, Xinbing Wang, Chenghu Zhou, “Ultra-Low-Power Backscatter for Large-Scale and High-Rate Sensing”, IEEE Transactions on Networking (TON, CCF-A). 2026
@@ -66,8 +66,8 @@ I am always looking for self-motivated students who are interested in pursuing a
 11.	**Meng Jin**, Kexin Li, Xiaohua Tian, Xinbing Wang, Chenghu Zhou, “Graph Based RFID Grouping for Fast and Robust Inventory Tracking”, IEEE Transactions on Mobile Computing (TMC, CCF-A). 2024
 12.	**Meng Jin**, Shun Yao, Kexin Li, Xiaohua Tian, Xinbing Wang, Chenghu Zhou, Xinde Cao, “Fine-Grained UHF RFID Localization for Robotics”, IEEE Transactions on Networking (TON, CCF-A). 2024
 13.	**Meng Jin**, Yuan He, Yunhao Liu, Xinbing Wang, “Covert Communication with Acoustic Noise”, IEEE Transactions on Networking (TON, CCF-A). 2024
-14.	Wenhui Li, **Meng Jin**, Xiaohua Tian, “Intra-Band LTE Backscatter”, Journal of Communications and Information Networks (JCIN). 2024
-15.	Qianwu Chen, Mingqi Xie, **Meng Jin**, Xiaohua Tian, “StableFP: NN-Based Hardware Fingerprint Extractor for LoRa Device Identification”, Journal of Communications and Information Networks (JCIN). 2024
+14.	Wenhui Li, **Meng Jin**, Xiaohua Tian, “Intra-Band LTE Backscatter”, Journal of Communications and Information Networks (JCIN, 中国通信学会T1). 2024
+15.	Qianwu Chen, Mingqi Xie, **Meng Jin**, Xiaohua Tian, “StableFP: NN-Based Hardware Fingerprint Extractor for LoRa Device Identification”, Journal of Communications and Information Networks (JCIN, 中国通信学会T1). 2024
 16.	**Meng Jin***, Xinbing Wang, Chenghu Zhou, “Key Agreement on IoT Devices with Echo Profiling”, IEEE Transactions on Networking (TON, CCF-A). 2023
 17.	**Meng Jin**, Yuan He, Songzhen Yang, Yunhao Liu, Li Yan, Yuyi Sun, "Versatile RFID-based Sensing: Model, Algorithm, and Applications", IEEE Transactions on Mobile Computing (TMC, CCF-A), Accepted. 2022
 18.	Songzhou Yang, **Meng Jin**, Yuan He, “Continuous Gaze Tracking With Implicit Saliency-Aware Calibration on Mobile Devices” , IEEE Transactions on Mobile Computing (TMC, CCF-A), Accepted. 2022
